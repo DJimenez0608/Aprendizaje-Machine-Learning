@@ -2,6 +2,8 @@
 
 [← Índice](README.md)
 
+> Es material de consulta, no un requisito. Ven cuando te encuentres un término que no recuerdes.
+
 ## Vectores y matrices
 
 | Objeto  | Qué es                | Ejemplo en ML                  | `shape`  |

@@ -110,4 +110,4 @@ Dos lecciones:
 - El MAE pasó de 4 a 9 y el sesgo sigue en 0. ¿Qué pudo haber pasado? ¿Y si el sesgo fuera +8?
 - Escribe dos alertas para el modelo de entregas, con su umbral y la acción que dispara cada una.
 
-Ejercicio guiado: [9. Del notebook al mundo real](../../ejercicios/09-del-notebook-al-mundo-real.ipynb).
+Ejercicio guiado: [8. Del notebook al mundo real](../../ejercicios/08-del-notebook-al-mundo-real.ipynb).

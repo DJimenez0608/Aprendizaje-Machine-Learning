@@ -107,4 +107,4 @@ el peor modelo. Con el grado 2 ya elegido, recién ahí se usa la prueba: da un 
 - MAE de 3 en entrenamiento y 11 en validación: ¿qué pasa y qué probarías? ¿Y si fueran 10 y 11?
 - ¿Qué validador usarías para ventas diarias? ¿Y para varias consultas de los mismos pacientes?
 
-Ejercicio guiado: [5. Medir y validar](../../ejercicios/05-medir-y-validar.ipynb).
+Ejercicio guiado: [4. Medir y validar](../../ejercicios/04-medir-y-validar.ipynb).

@@ -1,16 +1,18 @@
 # Matemáticas de apoyo
 
+> **Opcional.** Aquí están las cuentas por dentro. No hace falta para los ejercicios ni para el proyecto.
+
 ## En palabras simples
 
-Para entender regresión lineal solo hacen falta tres ideas: **sumar muchas cosas** (sumatoria), **saber hacia
+Para calcular una regresión lineal por tu cuenta solo hacen falta tres ideas: **sumar muchas cosas** (sumatoria), **saber hacia
 dónde baja una curva** (derivada) y **hacer muchas cuentas de una vez** (matrices).
 
 Lo general (producto punto, media, varianza, correlación) ya está en
-[Fundamentos: Matemáticas](../../../../fundamentos/01-matematicas.md). Aquí va solo lo específico de este modelo.
+[Fundamentos: Matemáticas](../../../../../fundamentos/01-matematicas.md). Aquí va solo lo específico de este modelo.
 
 ## Para qué sirve
 
-Para leer las fórmulas de los demás archivos sin memorizarlas. Si entiendes qué hace cada símbolo, puedes
+Para leer las fórmulas de esta carpeta sin memorizarlas. Si entiendes qué hace cada símbolo, puedes
 programarlas tú mismo.
 
 ## Cómo funciona
@@ -88,4 +90,4 @@ La primera fila, a mano: $1 \times 7{,}7 + 1 \times 4{,}1 = 11{,}8$.
 - Calcula a mano la predicción y el residuo de la tercera fila.
 - ¿Cuál es la derivada de $(w - 3)^2$? ¿Para qué valor de $w$ es 0?
 
-Ejercicios guiados: [2. La recta a mano](../ejercicios/02-la-recta-a-mano.ipynb) · [3. Descenso del gradiente](../ejercicios/03-descenso-del-gradiente.ipynb).
+Ejercicios guiados: [La recta a mano](../../ejercicios/a-fondo/01-la-recta-a-mano.ipynb) · [Descenso del gradiente](../../ejercicios/a-fondo/02-descenso-del-gradiente.ipynb).

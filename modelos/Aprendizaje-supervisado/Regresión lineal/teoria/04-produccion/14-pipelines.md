@@ -112,4 +112,4 @@ Con datos en el tiempo, cambia `cv=5` por `cv=TimeSeriesSplit(5)`.
 - En 5 cortes de validación cruzada, ¿cuántas medianas distintas se calculan para `km`? ¿Por qué?
 - ¿Cómo se llamaría en `GridSearchCV` el parámetro `strategy` del imputador de arriba?
 
-Ejercicio guiado: [9. Del notebook al mundo real](../../ejercicios/09-del-notebook-al-mundo-real.ipynb).
+Ejercicio guiado: [8. Del notebook al mundo real](../../ejercicios/08-del-notebook-al-mundo-real.ipynb).

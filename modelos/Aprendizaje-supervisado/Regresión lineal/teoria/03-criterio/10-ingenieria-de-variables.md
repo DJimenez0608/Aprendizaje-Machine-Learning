@@ -93,4 +93,4 @@ ventas.shift(1).rolling(3).mean()        # media de los 3 días previos, sin inc
 - La demanda de helados sube con la temperatura, pero a más de 38 °C baja porque nadie sale. ¿Qué columnas crearías?
 - ¿Por qué `y.rolling(7).mean()` tiene fuga y `y.shift(1).rolling(7).mean()` no?
 
-Ejercicio guiado: [6. Leer residuos y crear variables](../../ejercicios/06-leer-residuos-y-crear-variables.ipynb).
+Ejercicio guiado: [5. Leer residuos y crear variables](../../ejercicios/05-leer-residuos-y-crear-variables.ipynb).

@@ -1,5 +1,7 @@
 # Descenso del gradiente
 
+> **Opcional.** Aquí están las cuentas por dentro. No hace falta para los ejercicios ni para el proyecto.
+
 ## En palabras simples
 
 Estás en una montaña con niebla y quieres bajar. No ves el valle, pero sientes hacia dónde se inclina el suelo.
@@ -106,4 +108,4 @@ Llega al mismo resultado que mínimos cuadrados. Fíjate en que el costo baja r�
 - Calcula a mano el segundo paso con $\alpha = 0{,}01$. Debe dar $w \approx 2{,}404$ y $b \approx 0{,}710$.
 - Encuentra probando la $\alpha$ más grande que todavía converge con estos datos.
 
-Ejercicio guiado: [3. Descenso del gradiente](../../ejercicios/03-descenso-del-gradiente.ipynb).
+Ejercicio guiado: [Descenso del gradiente](../../ejercicios/a-fondo/02-descenso-del-gradiente.ipynb).

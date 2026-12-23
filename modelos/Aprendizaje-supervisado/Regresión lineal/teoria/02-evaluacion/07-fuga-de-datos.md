@@ -97,4 +97,4 @@ Quieres predecir **al inicio del mes** cuánto gastará un cliente. ¿Cuáles ti
 - Promedio histórico del cliente calculado con todo el archivo.
 - Ciudad del cliente.
 
-Ejercicio guiado: [4. Limpiar sin hacer trampa](../../ejercicios/04-limpiar-sin-hacer-trampa.ipynb).
+Ejercicio guiado: [3. Limpiar sin hacer trampa](../../ejercicios/03-limpiar-sin-hacer-trampa.ipynb).

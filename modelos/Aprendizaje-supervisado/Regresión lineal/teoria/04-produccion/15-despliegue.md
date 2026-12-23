@@ -110,4 +110,4 @@ Para una API, esa misma función `predecir` se expone con una librería como Fas
 - ¿Lotes o en línea? (a) Planear la ruta de mañana. (b) Mostrar el tiempo de llegada al confirmar un pedido.
 - ¿Qué más validarías en `predecir`? Piensa en tipos de datos y en valores negativos.
 
-Ejercicio guiado: [9. Del notebook al mundo real](../../ejercicios/09-del-notebook-al-mundo-real.ipynb).
+Ejercicio guiado: [8. Del notebook al mundo real](../../ejercicios/08-del-notebook-al-mundo-real.ipynb).

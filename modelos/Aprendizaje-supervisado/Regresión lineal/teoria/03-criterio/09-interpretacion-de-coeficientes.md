@@ -104,4 +104,4 @@ dicen lo mismo. **Se puede predecir, pero no interpretar.**
 - El peso de `zona_sur` es −4 y la referencia es `centro`. Escríbelo en una frase para un cliente.
 - Un modelo dice que más bomberos se asocian con más daños en un incendio. ¿Qué variable falta?
 
-Ejercicio guiado: [8. Explicar el modelo](../../ejercicios/08-explicar-el-modelo.ipynb).
+Ejercicio guiado: [7. Explicar el modelo](../../ejercicios/07-explicar-el-modelo.ipynb).

@@ -1,4 +1,6 @@
-# Modelo y mínimos cuadrados
+# Mínimos cuadrados
+
+> **Opcional.** Aquí están las cuentas por dentro. No hace falta para los ejercicios ni para el proyecto.
 
 ## En palabras simples
 
@@ -106,4 +108,4 @@ modelo.predict([[6]])                          # array([32.3])
 - Quita el último pedido (5 km) y recalcula $w$ y $b$ a mano.
 - Cambia 28 por 60 y vuelve a ajustar. ¿Cuánto se movió la recta por un solo punto?
 
-Ejercicio guiado: [2. La recta a mano](../../ejercicios/02-la-recta-a-mano.ipynb).
+Ejercicio guiado: [La recta a mano](../../ejercicios/a-fondo/01-la-recta-a-mano.ipynb).

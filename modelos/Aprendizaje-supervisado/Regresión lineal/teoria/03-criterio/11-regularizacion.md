@@ -102,4 +102,4 @@ for modelo in (LinearRegression(), RidgeCV(alphas=alfas), LassoCV(alphas=alfas, 
 - Con $\alpha$ enorme, ¿qué predice Ridge para cualquier pedido?
 - Tienes 5 variables, 100.000 filas y errores iguales en entrenamiento y validación. ¿Ayudará regularizar? ¿Por qué?
 
-Ejercicio guiado: [7. Regularización](../../ejercicios/07-regularizacion.ipynb).
+Ejercicio guiado: [6. Regularización](../../ejercicios/06-regularizacion.ipynb).

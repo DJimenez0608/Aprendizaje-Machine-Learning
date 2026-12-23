@@ -97,4 +97,4 @@ En un proyecto real esto se hace dentro de un [pipeline](../04-produccion/14-pip
 - Una columna `dia_semana` va de 0 a 6. ¿Qué asume el modelo si la dejas así? ¿Cómo la codificarías?
 - ¿Por qué `test` se rellena con la mediana de `train` y no con la suya?
 
-Ejercicio guiado: [4. Limpiar sin hacer trampa](../../ejercicios/04-limpiar-sin-hacer-trampa.ipynb).
+Ejercicio guiado: [3. Limpiar sin hacer trampa](../../ejercicios/03-limpiar-sin-hacer-trampa.ipynb).

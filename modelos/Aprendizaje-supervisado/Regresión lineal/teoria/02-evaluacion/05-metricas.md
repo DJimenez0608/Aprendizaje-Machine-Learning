@@ -93,4 +93,4 @@ R² a mano: $1 - 1{,}9 / 170 = 0{,}989$.
   elegirías para prometer horas de llegada?
 - ¿Cómo puede un R² ser negativo?
 
-Ejercicio guiado: [5. Medir y validar](../../ejercicios/05-medir-y-validar.ipynb).
+Ejercicio guiado: [4. Medir y validar](../../ejercicios/04-medir-y-validar.ipynb).

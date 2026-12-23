@@ -105,4 +105,4 @@ variance_inflation_factor(D, 1)                  # muy por encima de 10
 - Dibuja a mano cómo se verían los residuos con: relación en U, varianza creciente y todo en orden.
 - Los residuos de los lunes son casi todos positivos. ¿Qué le falta al modelo?
 
-Ejercicio guiado: [6. Leer residuos y crear variables](../../ejercicios/06-leer-residuos-y-crear-variables.ipynb).
+Ejercicio guiado: [5. Leer residuos y crear variables](../../ejercicios/05-leer-residuos-y-crear-variables.ipynb).
